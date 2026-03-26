@@ -104,6 +104,9 @@ const gaurav: Developer = {
 <li>📦 Order tracking & management</li>
 </ul>
 
+🔗 <b>GitHub:</b> https://github.com/coder-gaurav69/Nexora  
+🌐 <b>Live:</b> https://nexora-j4ds.onrender.com  
+
 ![MERN](https://img.shields.io/badge/MERN-Stack-61DAFB?style=flat-square&logo=react)
 ![JWT](https://img.shields.io/badge/JWT-Auth-000000?style=flat-square&logo=jsonwebtokens)
 ![MongoDB](https://img.shields.io/badge/MongoDB-DB-47A248?style=flat-square&logo=mongodb)
@@ -118,6 +121,9 @@ const gaurav: Developer = {
 <li>⬇️ One-click image download</li>
 <li>📱 Fully responsive design</li>
 </ul>
+
+🔗 <b>GitHub:</b> https://github.com/coder-gaurav69/DreamCanvas  
+🌐 <b>Live:</b> https://dreamcanvas-fyfh.onrender.com  
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-API-412991?style=flat-square&logo=openai)
 ![React](https://img.shields.io/badge/React-UI-61DAFB?style=flat-square&logo=react)
@@ -136,6 +142,9 @@ const gaurav: Developer = {
 <li>💳 Payment flow integration</li>
 </ul>
 
+🔗 <b>GitHub:</b> https://github.com/coder-gaurav69/TomatoApp  
+🌐 <b>Live:</b> https://tomato-app-sandy.vercel.app  
+
 ![Node](https://img.shields.io/badge/Node.js-Backend-339933?style=flat-square&logo=nodedotjs)
 ![MongoDB](https://img.shields.io/badge/MongoDB-DB-47A248?style=flat-square&logo=mongodb)
 ![Express](https://img.shields.io/badge/Express-API-000000?style=flat-square&logo=express)
@@ -151,6 +160,9 @@ const gaurav: Developer = {
 <li>💬 In-call text messaging</li>
 </ul>
 
+🔗 <b>GitHub:</b> https://github.com/coder-gaurav69/Streamer  
+🌐 <b>Live:</b> https://streamer-1.onrender.com  
+
 ![WebRTC](https://img.shields.io/badge/WebRTC-P2P-333333?style=flat-square&logo=webrtc)
 ![Socket.io](https://img.shields.io/badge/Socket.io-Realtime-010101?style=flat-square&logo=socketdotio)
 ![Node](https://img.shields.io/badge/Node.js-Backend-339933?style=flat-square&logo=nodedotjs)
@@ -158,7 +170,6 @@ const gaurav: Developer = {
 </td>
 </tr>
 </table>
-
 <br/>
 
 ---
